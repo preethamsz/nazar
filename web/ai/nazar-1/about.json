@@ -1,0 +1,1 @@
+{"name": "nazar-1", "names": ["auto", "bike", "car", "bus", "truck", "cycle"], "made": "ce7363a6", "test": {"picture": "clips/india.jpg", "answers": [["car", [256, 247, 504, 446]], ["car", [626, 260, 863, 365]], ["car", [188, 217, 349, 378]], ["car", [478, 241, 560, 308]], ["bus", [602, 186, 764, 330]]]}}

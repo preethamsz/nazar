@@ -1,0 +1,1174 @@
+{
+ "india_00020.jpg": {
+  "done": true,
+  "boxes": [
+   {
+    "name": "auto",
+    "box": [
+     799,
+     333,
+     867,
+     394
+    ],
+    "by": "you",
+    "checked": true
+   },
+   {
+    "name": "person",
+    "box": [
+     196,
+     278,
+     221,
+     310
+    ],
+    "by": "you",
+    "checked": true
+   },
+   {
+    "name": "person",
+    "box": [
+     231,
+     288,
+     269,
+     394
+    ],
+    "by": "you",
+    "checked": true
+   },
+   {
+    "name": "car",
+    "box": [
+     353,
+     307,
+     594,
+     506
+    ],
+    "by": "ai",
+    "checked": true
+   },
+   {
+    "name": "car",
+    "box": [
+     737,
+     336,
+     799,
+     377
+    ],
+    "by": "ai",
+    "checked": true
+   },
+   {
+    "name": "car",
+    "box": [
+     339,
+     299,
+     458,
+     428
+    ],
+    "by": "ai",
+    "checked": true
+   },
+   {
+    "name": "car",
+    "box": [
+     862,
+     362,
+     974,
+     401
+    ],
+    "by": "ai",
+    "checked": true
+   },
+   {
+    "name": "bike",
+    "box": [
+     204,
+     322,
+     298,
+     493
+    ],
+    "by": "ai",
+    "checked": true
+   },
+   {
+    "name": "car",
+    "box": [
+     285,
+     312,
+     349,
+     413
+    ],
+    "by": "ai",
+    "checked": true
+   },
+   {
+    "name": "car",
+    "box": [
+     624,
+     316,
+     676,
+     367
+    ],
+    "by": "ai",
+    "checked": true
+   },
+   {
+    "name": "bus",
+    "box": [
+     498,
+     273,
+     587,
+     352
+    ],
+    "by": "ai",
+    "checked": true
+   },
+   {
+    "name": "person",
+    "box": [
+     757,
+     42,
+     1280,
+     710
+    ],
+    "by": "ai",
+    "checked": true
+   }
+  ]
+ },
+ "india_00046.jpg": {
+  "done": true,
+  "boxes": [
+   {
+    "name": "car",
+    "box": [
+     378,
+     287,
+     601,
+     468
+    ],
+    "by": "ai",
+    "checked": true
+   },
+   {
+    "name": "car",
+    "box": [
+     691,
+     302,
+     755,
+     348
+    ],
+    "by": "ai",
+    "checked": true
+   },
+   {
+    "name": "car",
+    "box": [
+     807,
+     315,
+     891,
+     363
+    ],
+    "by": "ai",
+    "checked": true
+   },
+   {
+    "name": "bike",
+    "box": [
+     243,
+     356,
+     292,
+     458
+    ],
+    "by": "ai",
+    "checked": true
+   },
+   {
+    "name": "car",
+    "box": [
+     356,
+     271,
+     481,
+     394
+    ],
+    "by": "ai",
+    "checked": true
+   },
+   {
+    "name": "bus",
+    "box": [
+     554,
+     246,
+     648,
+     335
+    ],
+    "by": "ai",
+    "checked": true
+   },
+   {
+    "name": "car",
+    "box": [
+     290,
+     292,
+     352,
+     383
+    ],
+    "by": "ai",
+    "checked": true
+   },
+   {
+    "name": "bus",
+    "box": [
+     463,
+     236,
+     523,
+     287
+    ],
+    "by": "ai",
+    "checked": true
+   },
+   {
+    "name": "car",
+    "box": [
+     761,
+     303,
+     819,
+     346
+    ],
+    "by": "ai",
+    "checked": true
+   },
+   {
+    "name": "skip",
+    "box": [
+     780,
+     19,
+     1280,
+     710
+    ],
+    "by": "ai",
+    "checked": true
+   },
+   {
+    "name": "person",
+    "box": [
+     205,
+     267,
+     244,
+     361
+    ],
+    "by": "ai",
+    "checked": true
+   },
+   {
+    "name": "person",
+    "box": [
+     278,
+     295,
+     331,
+     421
+    ],
+    "by": "ai",
+    "checked": true
+   },
+   {
+    "name": "person",
+    "box": [
+     246,
+     263,
+     277,
+     301
+    ],
+    "by": "ai",
+    "checked": true
+   }
+  ]
+ },
+ "india_00081.jpg": {
+  "done": true,
+  "boxes": [
+   {
+    "name": "car",
+    "box": [
+     383,
+     255,
+     598,
+     429
+    ],
+    "by": "ai",
+    "checked": true
+   },
+   {
+    "name": "car",
+    "box": [
+     894,
+     289,
+     991,
+     339
+    ],
+    "by": "ai",
+    "checked": true
+   },
+   {
+    "name": "car",
+    "box": [
+     784,
+     276,
+     860,
+     331
+    ],
+    "by": "ai",
+    "checked": true
+   },
+   {
+    "name": "bus",
+    "box": [
+     599,
+     210,
+     712,
+     304
+    ],
+    "by": "ai",
+    "checked": true
+   },
+   {
+    "name": "car",
+    "box": [
+     288,
+     256,
+     392,
+     356
+    ],
+    "by": "ai",
+    "checked": true
+   },
+   {
+    "name": "bike",
+    "box": [
+     240,
+     259,
+     308,
+     421
+    ],
+    "by": "ai",
+    "checked": true
+   },
+   {
+    "name": "bus",
+    "box": [
+     548,
+     203,
+     625,
+     270
+    ],
+    "by": "ai",
+    "checked": true
+   },
+   {
+    "name": "car",
+    "box": [
+     367,
+     236,
+     485,
+     318
+    ],
+    "by": "ai",
+    "checked": true
+   },
+   {
+    "name": "person",
+    "box": [
+     1069,
+     294,
+     1108,
+     368
+    ],
+    "by": "ai",
+    "checked": true
+   },
+   {
+    "name": "person",
+    "box": [
+     486,
+     82,
+     607,
+     180
+    ],
+    "by": "ai",
+    "checked": true
+   },
+   {
+    "name": "person",
+    "box": [
+     1040,
+     289,
+     1061,
+     348
+    ],
+    "by": "ai",
+    "checked": true
+   },
+   {
+    "name": "person",
+    "box": [
+     268,
+     231,
+     289,
+     271
+    ],
+    "by": "ai",
+    "checked": true
+   }
+  ]
+ },
+ "india_00115.jpg": {
+  "done": true,
+  "boxes": [
+   {
+    "name": "car",
+    "box": [
+     397,
+     253,
+     613,
+     429
+    ],
+    "by": "ai",
+    "checked": true
+   },
+   {
+    "name": "car",
+    "box": [
+     913,
+     281,
+     1017,
+     347
+    ],
+    "by": "ai",
+    "checked": true
+   },
+   {
+    "name": "car",
+    "box": [
+     572,
+     253,
+     686,
+     324
+    ],
+    "by": "ai",
+    "checked": true
+   },
+   {
+    "name": "car",
+    "box": [
+     374,
+     243,
+     498,
+     361
+    ],
+    "by": "ai",
+    "checked": true
+   },
+   {
+    "name": "car",
+    "box": [
+     1010,
+     290,
+     1115,
+     345
+    ],
+    "by": "ai",
+    "checked": true
+   },
+   {
+    "name": "car",
+    "box": [
+     326,
+     246,
+     397,
+     321
+    ],
+    "by": "ai",
+    "checked": true
+   },
+   {
+    "name": "bike",
+    "box": [
+     229,
+     264,
+     326,
+     428
+    ],
+    "by": "ai",
+    "checked": true
+   },
+   {
+    "name": "bus",
+    "box": [
+     663,
+     204,
+     780,
+     303
+    ],
+    "by": "ai",
+    "checked": true
+   },
+   {
+    "name": "person",
+    "box": [
+     296,
+     226,
+     320,
+     265
+    ],
+    "by": "ai",
+    "checked": true
+   },
+   {
+    "name": "person",
+    "box": [
+     755,
+     78,
+     852,
+     167
+    ],
+    "by": "ai",
+    "checked": true
+   },
+   {
+    "name": "person",
+    "box": [
+     866,
+     261,
+     894,
+     307
+    ],
+    "by": "ai",
+    "checked": true
+   }
+  ]
+ },
+ "india_00145.jpg": {
+  "done": true,
+  "boxes": [
+   {
+    "name": "car",
+    "box": [
+     405,
+     236,
+     624,
+     415
+    ],
+    "by": "ai",
+    "checked": true
+   },
+   {
+    "name": "bus",
+    "box": [
+     709,
+     186,
+     840,
+     288
+    ],
+    "by": "ai",
+    "checked": true
+   },
+   {
+    "name": "car",
+    "box": [
+     612,
+     238,
+     797,
+     320
+    ],
+    "by": "ai",
+    "checked": true
+   },
+   {
+    "name": "car",
+    "box": [
+     373,
+     220,
+     502,
+     350
+    ],
+    "by": "ai",
+    "checked": true
+   },
+   {
+    "name": "car",
+    "box": [
+     525,
+     220,
+     642,
+     288
+    ],
+    "by": "ai",
+    "checked": true
+   },
+   {
+    "name": "car",
+    "box": [
+     854,
+     222,
+     879,
+     249
+    ],
+    "by": "ai",
+    "checked": true
+   },
+   {
+    "name": "car",
+    "box": [
+     936,
+     235,
+     961,
+     259
+    ],
+    "by": "ai",
+    "checked": true
+   },
+   {
+    "name": "bike",
+    "box": [
+     262,
+     215,
+     352,
+     415
+    ],
+    "by": "ai",
+    "checked": true
+   },
+   {
+    "name": "skip",
+    "box": [
+     855,
+     428,
+     1280,
+     716
+    ],
+    "by": "ai",
+    "checked": true
+   },
+   {
+    "name": "car",
+    "box": [
+     1077,
+     279,
+     1272,
+     398
+    ],
+    "by": "ai",
+    "checked": true
+   },
+   {
+    "name": "car",
+    "box": [
+     966,
+     239,
+     1001,
+     270
+    ],
+    "by": "ai",
+    "checked": true
+   },
+   {
+    "name": "person",
+    "box": [
+     943,
+     259,
+     975,
+     274
+    ],
+    "by": "ai",
+    "checked": true
+   }
+  ]
+ },
+ "india_00179.jpg": {
+  "done": true,
+  "boxes": [
+   {
+    "name": "car",
+    "box": [
+     408,
+     207,
+     635,
+     393
+    ],
+    "by": "ai",
+    "checked": true
+   },
+   {
+    "name": "car",
+    "box": [
+     709,
+     215,
+     952,
+     305
+    ],
+    "by": "ai",
+    "checked": true
+   },
+   {
+    "name": "bus",
+    "box": [
+     751,
+     152,
+     886,
+     232
+    ],
+    "by": "ai",
+    "checked": true
+   },
+   {
+    "name": "car",
+    "box": [
+     363,
+     179,
+     504,
+     315
+    ],
+    "by": "ai",
+    "checked": true
+   },
+   {
+    "name": "car",
+    "box": [
+     1204,
+     268,
+     1247,
+     352
+    ],
+    "by": "ai",
+    "checked": true
+   },
+   {
+    "name": "car",
+    "box": [
+     1002,
+     218,
+     1046,
+     247
+    ],
+    "by": "ai",
+    "checked": true
+   },
+   {
+    "name": "car",
+    "box": [
+     522,
+     189,
+     662,
+     262
+    ],
+    "by": "ai",
+    "checked": true
+   },
+   {
+    "name": "car",
+    "box": [
+     219,
+     182,
+     289,
+     265
+    ],
+    "by": "ai",
+    "checked": true
+   },
+   {
+    "name": "auto",
+    "box": [
+     966,
+     215,
+     991,
+     239
+    ],
+    "by": "ai",
+    "checked": true
+   },
+   {
+    "name": "person",
+    "box": [
+     823,
+     31,
+     1280,
+     714
+    ],
+    "by": "ai",
+    "checked": true
+   },
+   {
+    "name": "person",
+    "box": [
+     289,
+     179,
+     327,
+     233
+    ],
+    "by": "ai",
+    "checked": true
+   },
+   {
+    "name": "person",
+    "box": [
+     566,
+     28,
+     847,
+     135
+    ],
+    "by": "ai",
+    "checked": true
+   }
+  ]
+ },
+ "india_00216.jpg": {
+  "done": true,
+  "boxes": [
+   {
+    "name": "car",
+    "box": [
+     186,
+     231,
+     457,
+     430
+    ],
+    "by": "ai",
+    "checked": true
+   },
+   {
+    "name": "bus",
+    "box": [
+     533,
+     162,
+     691,
+     322
+    ],
+    "by": "ai",
+    "checked": true
+   },
+   {
+    "name": "car",
+    "box": [
+     82,
+     197,
+     250,
+     370
+    ],
+    "by": "ai",
+    "checked": true
+   },
+   {
+    "name": "car",
+    "box": [
+     427,
+     227,
+     501,
+     286
+    ],
+    "by": "ai",
+    "checked": true
+   },
+   {
+    "name": "car",
+    "box": [
+     605,
+     239,
+     886,
+     338
+    ],
+    "by": "ai",
+    "checked": true
+   },
+   {
+    "name": "car",
+    "box": [
+     786,
+     238,
+     834,
+     280
+    ],
+    "by": "ai",
+    "checked": true
+   },
+   {
+    "name": "person",
+    "box": [
+     674,
+     3,
+     1280,
+     713
+    ],
+    "by": "ai",
+    "checked": true
+   },
+   {
+    "name": "person",
+    "box": [
+     3,
+     223,
+     75,
+     331
+    ],
+    "by": "ai",
+    "checked": true
+   },
+   {
+    "name": "person",
+    "box": [
+     452,
+     55,
+     635,
+     154
+    ],
+    "by": "ai",
+    "checked": true
+   }
+  ]
+ },
+ "india_00245.jpg": {
+  "done": true,
+  "boxes": [
+   {
+    "name": "car",
+    "box": [
+     238,
+     244,
+     529,
+     468
+    ],
+    "by": "ai",
+    "checked": true
+   },
+   {
+    "name": "car",
+    "box": [
+     475,
+     254,
+     538,
+     317
+    ],
+    "by": "ai",
+    "checked": true
+   },
+   {
+    "name": "bus",
+    "box": [
+     564,
+     176,
+     738,
+     367
+    ],
+    "by": "ai",
+    "checked": true
+   },
+   {
+    "name": "car",
+    "box": [
+     791,
+     271,
+     1140,
+     385
+    ],
+    "by": "ai",
+    "checked": true
+   },
+   {
+    "name": "car",
+    "box": [
+     796,
+     273,
+     842,
+     301
+    ],
+    "by": "ai",
+    "checked": true
+   },
+   {
+    "name": "car",
+    "box": [
+     751,
+     269,
+     778,
+     298
+    ],
+    "by": "ai",
+    "checked": true
+   },
+   {
+    "name": "person",
+    "box": [
+     769,
+     2,
+     1279,
+     712
+    ],
+    "by": "ai",
+    "checked": true
+   },
+   {
+    "name": "person",
+    "box": [
+     365,
+     74,
+     469,
+     174
+    ],
+    "by": "ai",
+    "checked": true
+   }
+  ]
+ },
+ "india_00286.jpg": {
+  "done": true,
+  "boxes": [
+   {
+    "name": "car",
+    "box": [
+     222,
+     247,
+     526,
+     487
+    ],
+    "by": "ai",
+    "checked": true
+   },
+   {
+    "name": "car",
+    "box": [
+     2,
+     205,
+     119,
+     458
+    ],
+    "by": "ai",
+    "checked": true
+   },
+   {
+    "name": "bus",
+    "box": [
+     542,
+     152,
+     739,
+     405
+    ],
+    "by": "ai",
+    "checked": true
+   },
+   {
+    "name": "car",
+    "box": [
+     745,
+     280,
+     800,
+     322
+    ],
+    "by": "ai",
+    "checked": true
+   },
+   {
+    "name": "car",
+    "box": [
+     203,
+     259,
+     280,
+     318
+    ],
+    "by": "ai",
+    "checked": true
+   },
+   {
+    "name": "person",
+    "box": [
+     716,
+     2,
+     1280,
+     712
+    ],
+    "by": "ai",
+    "checked": true
+   },
+   {
+    "name": "person",
+    "box": [
+     330,
+     54,
+     654,
+     171
+    ],
+    "by": "ai",
+    "checked": true
+   }
+  ]
+ },
+ "india_00314.jpg": {
+  "done": true,
+  "boxes": [
+   {
+    "name": "car",
+    "box": [
+     269,
+     247,
+     567,
+     486
+    ],
+    "by": "ai",
+    "checked": true
+   },
+   {
+    "name": "bus",
+    "box": [
+     607,
+     130,
+     872,
+     434
+    ],
+    "by": "ai",
+    "checked": true
+   },
+   {
+    "name": "car",
+    "box": [
+     221,
+     263,
+     300,
+     322
+    ],
+    "by": "ai",
+    "checked": true
+   },
+   {
+    "name": "person",
+    "box": [
+     799,
+     1,
+     1279,
+     710
+    ],
+    "by": "ai",
+    "checked": true
+   },
+   {
+    "name": "person",
+    "box": [
+     404,
+     68,
+     739,
+     178
+    ],
+    "by": "ai",
+    "checked": true
+   },
+   {
+    "name": "person",
+    "box": [
+     683,
+     222,
+     737,
+     265
+    ],
+    "by": "ai",
+    "checked": true
+   }
+  ]
+ }
+}

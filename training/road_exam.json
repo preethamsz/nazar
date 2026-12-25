@@ -1,0 +1,129 @@
+{
+ "day": "HYD-2018-08-24",
+ "photos": 1191,
+ "there": {
+  "auto": 727,
+  "bike": 4838,
+  "car": 2441,
+  "bus": 768,
+  "truck": 1328,
+  "cycle": 19,
+  "person": 1863,
+  "animal": 32
+ },
+ "results": {
+  "normal": {
+   "right": {
+    "car": 1495,
+    "bike": 1539,
+    "truck": 403,
+    "person": 291,
+    "bus": 250,
+    "cycle": 2,
+    "animal": 6
+   },
+   "wrong": {
+    "truck": 48,
+    "auto": 105,
+    "bus": 48,
+    "bike": 226,
+    "car": 55,
+    "cycle": 4,
+    "person": 5
+   },
+   "missed": {
+    "person": 1567,
+    "truck": 877,
+    "bus": 470,
+    "bike": 3073,
+    "car": 891,
+    "auto": 622,
+    "cycle": 13,
+    "animal": 26
+   },
+   "false": {
+    "bike": 108,
+    "car": 38,
+    "person": 18,
+    "truck": 16,
+    "bus": 7
+   }
+  },
+  "nazar-1": {
+   "right": {
+    "car": 1221,
+    "bike": 2203,
+    "truck": 340,
+    "bus": 170,
+    "auto": 92,
+    "cycle": 1
+   },
+   "wrong": {
+    "truck": 23,
+    "auto": 107,
+    "bike": 4,
+    "person": 4,
+    "car": 59,
+    "bus": 81,
+    "cycle": 1
+   },
+   "missed": {
+    "person": 1859,
+    "truck": 965,
+    "bus": 517,
+    "bike": 2631,
+    "car": 1161,
+    "auto": 528,
+    "cycle": 17,
+    "animal": 32
+   },
+   "false": {
+    "bike": 87,
+    "truck": 7,
+    "bus": 4,
+    "auto": 4,
+    "car": 7
+   }
+  },
+  "nazar-2": {
+   "right": {
+    "truck": 581,
+    "car": 1657,
+    "bike": 2627,
+    "person": 306,
+    "auto": 300,
+    "bus": 330,
+    "cycle": 1,
+    "animal": 3
+   },
+   "wrong": {
+    "auto": 34,
+    "truck": 43,
+    "person": 17,
+    "bus": 71,
+    "car": 36,
+    "bike": 24,
+    "cycle": 7
+   },
+   "missed": {
+    "person": 1540,
+    "truck": 704,
+    "bus": 367,
+    "bike": 2187,
+    "car": 748,
+    "auto": 393,
+    "cycle": 11,
+    "animal": 29
+   },
+   "false": {
+    "car": 61,
+    "bike": 101,
+    "truck": 43,
+    "auto": 10,
+    "bus": 12,
+    "person": 17,
+    "animal": 1
+   }
+  }
+ }
+}

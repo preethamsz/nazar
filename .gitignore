@@ -1,0 +1,15 @@
+# Packages, the AI's file, and videos stay on this computer.
+# Road videos show faces and number plates, so they never go to GitHub.
+.venv/
+__pycache__/
+models/
+videos/
+out/
+exam/frames/
+
+# Photos from the training show real people too, and the labels belong to IIIT Hyderabad.
+training/*.jpg
+training/road_exam_answers.json
+
+# The packed AI is big. You can make it again with src/pack.py
+web/ai/*/*.onnx

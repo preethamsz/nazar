@@ -1,0 +1,381 @@
+{
+ "exam": {
+  "nazar-1": {
+   "model": "models/nazar-1.pth",
+   "frames": 10,
+   "there": {
+    "auto": 16,
+    "bike": 9,
+    "car": 52,
+    "bus": 13,
+    "truck": 0,
+    "cycle": 0,
+    "person": 3,
+    "animal": 0
+   },
+   "right": {
+    "car": 35,
+    "bike": 8,
+    "bus": 6
+   },
+   "wrong": {
+    "bus": 1
+   },
+   "missed": {
+    "auto": 16,
+    "car": 17,
+    "bus": 6,
+    "person": 3,
+    "bike": 1
+   },
+   "false": {
+    "bike": 1
+   },
+   "called": {
+    "bus": {
+     "truck": 1
+    }
+   }
+  },
+  "nazar-2": {
+   "model": "models/nazar-2.pth",
+   "frames": 10,
+   "there": {
+    "auto": 16,
+    "bike": 9,
+    "car": 52,
+    "bus": 13,
+    "truck": 0,
+    "cycle": 0,
+    "person": 3,
+    "animal": 0
+   },
+   "right": {
+    "car": 46,
+    "bus": 8,
+    "bike": 9,
+    "auto": 1
+   },
+   "wrong": {
+    "auto": 2,
+    "bus": 3,
+    "car": 1
+   },
+   "missed": {
+    "auto": 13,
+    "bus": 2,
+    "car": 5,
+    "person": 3
+   },
+   "false": {
+    "bus": 1,
+    "bike": 1
+   },
+   "called": {
+    "auto": {
+     "car": 2
+    },
+    "bus": {
+     "truck": 3
+    },
+    "car": {
+     "auto": 1
+    }
+   }
+  },
+  "normal": {
+   "model": "RF-DETR Nano, trained on COCO",
+   "frames": 10,
+   "there": {
+    "auto": 16,
+    "bike": 9,
+    "car": 52,
+    "bus": 13,
+    "truck": 0,
+    "cycle": 0,
+    "person": 3,
+    "animal": 0
+   },
+   "right": {
+    "car": 45,
+    "bike": 3,
+    "bus": 8,
+    "person": 1
+   },
+   "wrong": {
+    "auto": 3,
+    "bike": 1,
+    "bus": 1
+   },
+   "missed": {
+    "bus": 4,
+    "auto": 13,
+    "car": 7,
+    "bike": 5,
+    "person": 2
+   },
+   "false": {
+    "car": 1,
+    "bike": 1
+   },
+   "called": {
+    "auto": {
+     "car": 3
+    },
+    "bike": {
+     "person": 1
+    },
+    "bus": {
+     "truck": 1
+    }
+   }
+  }
+ },
+ "road": {
+  "city": "Hyderabad",
+  "day": "2018-08-24",
+  "photos": 1191,
+  "there": {
+   "auto": 727,
+   "bike": 4838,
+   "car": 2441,
+   "bus": 768,
+   "truck": 1328,
+   "cycle": 19,
+   "person": 1863,
+   "animal": 32
+  },
+  "right": {
+   "normal": {
+    "auto": 0,
+    "bike": 1539,
+    "car": 1495,
+    "bus": 250,
+    "truck": 403,
+    "cycle": 2,
+    "person": 291,
+    "animal": 6
+   },
+   "nazar-1": {
+    "auto": 92,
+    "bike": 2203,
+    "car": 1221,
+    "bus": 170,
+    "truck": 340,
+    "cycle": 1,
+    "person": 0,
+    "animal": 0
+   },
+   "nazar-2": {
+    "auto": 300,
+    "bike": 2627,
+    "car": 1657,
+    "bus": 330,
+    "truck": 581,
+    "cycle": 1,
+    "person": 306,
+    "animal": 3
+   }
+  },
+  "false": {
+   "normal": 187,
+   "nazar-1": 109,
+   "nazar-2": 245
+  },
+  "trust": {
+   "normal": 0.849,
+   "nazar-1": 0.913,
+   "nazar-2": 0.926
+  },
+  "close": {
+   "there": {
+    "auto": 269,
+    "bike": 1612,
+    "car": 889,
+    "bus": 296,
+    "truck": 407,
+    "cycle": 5,
+    "person": 478,
+    "animal": 1
+   },
+   "right": {
+    "normal": {
+     "auto": 0,
+     "bike": 1089,
+     "car": 754,
+     "bus": 208,
+     "truck": 270,
+     "cycle": 2,
+     "person": 213,
+     "animal": 0
+    },
+    "nazar-1": {
+     "auto": 65,
+     "bike": 1267,
+     "car": 694,
+     "bus": 147,
+     "truck": 244,
+     "cycle": 1,
+     "person": 0,
+     "animal": 0
+    },
+    "nazar-2": {
+     "auto": 188,
+     "bike": 1346,
+     "car": 791,
+     "bus": 217,
+     "truck": 312,
+     "cycle": 1,
+     "person": 216,
+     "animal": 0
+    }
+   }
+  }
+ },
+ "drives": {
+  "india": [
+   "normal",
+   "nazar-1",
+   "nazar-2"
+  ]
+ },
+ "brains": [
+  {
+   "name": "nazar-1",
+   "names": [
+    "auto",
+    "bike",
+    "car",
+    "bus",
+    "truck",
+    "cycle"
+   ],
+   "made": "ce7363a6",
+   "test": {
+    "picture": "clips/india.jpg",
+    "answers": [
+     [
+      "car",
+      [
+       256,
+       247,
+       504,
+       446
+      ]
+     ],
+     [
+      "car",
+      [
+       626,
+       260,
+       863,
+       365
+      ]
+     ],
+     [
+      "car",
+      [
+       188,
+       217,
+       349,
+       378
+      ]
+     ],
+     [
+      "car",
+      [
+       478,
+       241,
+       560,
+       308
+      ]
+     ],
+     [
+      "bus",
+      [
+       602,
+       186,
+       764,
+       330
+      ]
+     ]
+    ]
+   },
+   "here": true
+  },
+  {
+   "name": "nazar-2",
+   "names": [
+    "auto",
+    "bike",
+    "car",
+    "bus",
+    "truck",
+    "cycle",
+    "person",
+    "animal"
+   ],
+   "made": "c749da9e",
+   "test": {
+    "picture": "clips/india.jpg",
+    "answers": [
+     [
+      "car",
+      [
+       261,
+       241,
+       506,
+       447
+      ]
+     ],
+     [
+      "car",
+      [
+       625,
+       263,
+       888,
+       360
+      ]
+     ],
+     [
+      "car",
+      [
+       185,
+       224,
+       350,
+       379
+      ]
+     ],
+     [
+      "car",
+      [
+       483,
+       246,
+       559,
+       303
+      ]
+     ],
+     [
+      "bus",
+      [
+       606,
+       192,
+       762,
+       331
+      ]
+     ],
+     [
+      "car",
+      [
+       858,
+       265,
+       902,
+       299
+      ]
+     ]
+    ]
+   },
+   "here": true
+  }
+ ]
+}

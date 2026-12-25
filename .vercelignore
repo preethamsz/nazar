@@ -1,0 +1,11 @@
+# Only the web folder goes online. The rest is for GitHub.
+/src
+/tests
+/training
+/exam
+/videos
+/models
+/out
+/docs
+/web/mark.html
+/requirements.txt

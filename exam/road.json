@@ -1,0 +1,101 @@
+{
+ "city": "Hyderabad",
+ "day": "2018-08-24",
+ "photos": 1191,
+ "there": {
+  "auto": 727,
+  "bike": 4838,
+  "car": 2441,
+  "bus": 768,
+  "truck": 1328,
+  "cycle": 19,
+  "person": 1863,
+  "animal": 32
+ },
+ "right": {
+  "normal": {
+   "auto": 0,
+   "bike": 1539,
+   "car": 1495,
+   "bus": 250,
+   "truck": 403,
+   "cycle": 2,
+   "person": 291,
+   "animal": 6
+  },
+  "nazar-1": {
+   "auto": 92,
+   "bike": 2203,
+   "car": 1221,
+   "bus": 170,
+   "truck": 340,
+   "cycle": 1,
+   "person": 0,
+   "animal": 0
+  },
+  "nazar-2": {
+   "auto": 300,
+   "bike": 2627,
+   "car": 1657,
+   "bus": 330,
+   "truck": 581,
+   "cycle": 1,
+   "person": 306,
+   "animal": 3
+  }
+ },
+ "false": {
+  "normal": 187,
+  "nazar-1": 109,
+  "nazar-2": 245
+ },
+ "trust": {
+  "normal": 0.849,
+  "nazar-1": 0.913,
+  "nazar-2": 0.926
+ },
+ "close": {
+  "there": {
+   "auto": 269,
+   "bike": 1612,
+   "car": 889,
+   "bus": 296,
+   "truck": 407,
+   "cycle": 5,
+   "person": 478,
+   "animal": 1
+  },
+  "right": {
+   "normal": {
+    "auto": 0,
+    "bike": 1089,
+    "car": 754,
+    "bus": 208,
+    "truck": 270,
+    "cycle": 2,
+    "person": 213,
+    "animal": 0
+   },
+   "nazar-1": {
+    "auto": 65,
+    "bike": 1267,
+    "car": 694,
+    "bus": 147,
+    "truck": 244,
+    "cycle": 1,
+    "person": 0,
+    "animal": 0
+   },
+   "nazar-2": {
+    "auto": 188,
+    "bike": 1346,
+    "car": 791,
+    "bus": 217,
+    "truck": 312,
+    "cycle": 1,
+    "person": 216,
+    "animal": 0
+   }
+  }
+ }
+}
